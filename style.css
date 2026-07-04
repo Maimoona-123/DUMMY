@@ -1,0 +1,41 @@
+p{
+    background-color: red;
+    /* text-align: center; */
+    width: 300px;
+    height: 100px;
+    /* overflow: scroll; */
+    /* padding: 20px; */
+    padding-top: 40px;
+    padding-left: 40px;
+    /* margin: 130px; */
+    margin: auto;
+    /* border-width: 10px;
+    border-style: solid;
+    border-color: green; */
+    border: 5px solid yellow;
+}
+
+body{
+    background-color: black;
+}
+
+.div{
+    
+    width: 400px;
+    height: 400px;
+    background-color: transparent;
+    margin: auto;
+    margin-top: 50px;
+    border-radius: 50%;
+    border: 10px solid rgb(255, 255, 255);
+}
+
+.div1{
+    width: 400px;
+    height: 400px;
+    background-color: transparent;
+    margin: auto;
+    margin-top: 50px;
+    border-radius: 50%;
+    border: 10px solid rgb(255, 255, 255);
+}
